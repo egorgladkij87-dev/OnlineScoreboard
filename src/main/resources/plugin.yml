@@ -1,0 +1,7 @@
+
+name: OnlineScoreboard
+version: 1.0
+main: ru.server.onlinescoreboard.OnlineScoreboard
+api-version: '26.3'
+author: Server
+description: Automatic online counter for scoreboard
